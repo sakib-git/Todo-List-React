@@ -4,7 +4,7 @@ import { ToastContainer } from 'kitzo';
 
 const App = () => {
   return (
-    <div className='bg-gray-300 h-screen pb-100'>
+    <div className='h-screen pb-100'>
     <TodoList></TodoList>
 
       <ToastContainer position={'top-right'}></ToastContainer>
