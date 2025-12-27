@@ -30,7 +30,7 @@ const TodoList = () => {
   };
 
   return (
-    <div className="flex justify-center items-center h-screen">
+    <div className="flex justify-center mt-10">
     
       <div className="bg-white max-w-[500px] w-full p-5 rounded-md  mx-3 ">
         <h1 className="text-3xl text-gray-400 text-center font-bold py-5">To-Do List</h1>
